@@ -266,11 +266,6 @@ pages['index.html'] = () => layout({
         <a href="${tel(site.phones[0])}" class="btn btn-plum">${ic('phone')}<span>تماس برای مشاوره</span></a>
         <a href="${igDm}" target="_blank" rel="noopener" class="btn btn-glass">${ic('insta')}پیام در اینستاگرام</a>
       </div>
-      <div class="hero-meta reveal">
-        <span>${ic('layers')}${fa(services.length)} خدمت تخصصی</span>
-        <i></i>
-        <span>${ic('pin')}تهران، خیابان بهبودی</span>
-      </div>
     </div>
 
     <div class="stage reveal zoom">
